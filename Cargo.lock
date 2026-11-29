@@ -4908,6 +4908,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "sqlite-gate"
+version = "0.1.0"
+dependencies = [
+ "sqlx",
+ "tokio",
+]
+
+[[package]]
 name = "sqlx"
 version = "0.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -6307,6 +6315,7 @@ dependencies = [
  "anyhow",
  "serde",
  "serde_json",
+ "sqlite-gate",
  "sqlx",
  "tauri",
  "tempfile",
@@ -6373,6 +6382,7 @@ name = "veydan-shell"
 version = "0.1.0"
 dependencies = [
  "arboard",
+ "block2",
  "getrandom 0.3.4",
  "jni 0.21.1",
  "ksni",
@@ -6384,6 +6394,7 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2 0.11.0",
+ "sqlite-gate",
  "sqlx",
  "tauri",
  "tauri-plugin-dialog",
