@@ -2,6 +2,19 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+  <!-- The recorder of the notes (ui/src/lib/notes/media/capture.ts) opens
+       the camera and the microphone through getUserMedia: without these
+       reasons iOS ends the app at the first request. The other languages
+       are in gen/apple/veydannotes_iOS/<lang>.lproj/InfoPlist.strings. -->
+  <key>NSCameraUsageDescription</key>
+  <string>Record video notes</string>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Record audio and video notes</string>
+  <key>NSAppTransportSecurity</key>
+  <dict>
+    <key>NSAllowsLocalNetworking</key>
+    <true/>
+  </dict>
   <!-- The scene lifecycle: an app built with the SDK of iOS 27 that does
        not adopt it stops at its first scene (EXC_BREAKPOINT in
        UIApplicationEvaluateRuntimeIssueForNoSceneLifecycleAdoption). tao
@@ -12,5 +25,21 @@
     <key>UIApplicationSupportsMultipleScenes</key>
     <true/>
   </dict>
+  <!-- A phone only, upright: UISupportedInterfaceOrientations is portrait
+       alone, no ~ipad key (TARGETED_DEVICE_FAMILY is 1 in project.yml). -->
+  <key>UISupportedInterfaceOrientations</key>
+  <array>
+    <string>UIInterfaceOrientationPortrait</string>
+  </array>
+  <!-- Standard algorithms only, not sold in France: the answer App Store
+       Connect gave for Space (2026-11-19); `true` wants a documentation
+       code (ITSEncryptionExportComplianceCode) and the upload is refused
+       without one (90592). -->
+  <key>ITSAppUsesNonExemptEncryption</key>
+  <false/>
+  <key>UIFileSharingEnabled</key>
+  <true/>
+  <key>LSSupportsOpeningDocumentsInPlace</key>
+  <true/>
 </dict>
 </plist>
