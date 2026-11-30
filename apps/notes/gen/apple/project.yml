@@ -10,7 +10,7 @@ configs:
 settingGroups:
   app:
     base:
-      PRODUCT_NAME: Veydan Notes
+      PRODUCT_NAME: vNotes
       PRODUCT_BUNDLE_IDENTIFIER: net.veydan.notes
 targetTemplates:
   app:

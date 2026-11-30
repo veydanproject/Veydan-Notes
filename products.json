@@ -19,6 +19,7 @@
     "notes": {
       "kind": "product",
       "app": "apps/notes",
+      "label": "vNotes",
       "tagline": {
         "en": "Notes with end-to-end encrypted sync.",
         "ru": "Заметки с синхронизацией и сквозным шифрованием.",
