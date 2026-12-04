@@ -38,6 +38,7 @@ note_attachment_add notes desktop
 note_attachment_add_from_path notes all
 note_attachment_delete notes all
 note_attachment_fetch notes all
+note_attachment_keep notes all
 note_attachment_list notes all
 note_attachment_open notes desktop
 note_attachment_read notes all
