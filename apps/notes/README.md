@@ -154,8 +154,13 @@ read it on the releases page before you update.
 
 ## Privacy
 
-- **No account, no telemetry.** The app talks only to your own sync storage
-  and to GitHub, to check for updates.
+- **No account, no telemetry.** The app talks to your own sync storage, to
+  GitHub to check for updates and, about once a day, to a Veydan server or
+  GitHub for the signed list of app versions that must be updated; that
+  request carries no key and nothing you wrote.
+- **Connections** to your sync storage and for updates offer a post-quantum
+  key exchange (X25519 with ML-KEM-768, the NIST standard FIPS 203), used
+  whenever the server supports it.
 - **Sync storage only ever sees ciphertext** — notes and attachments are
   encrypted on the device (XChaCha20-Poly1305, with a key derived from your
   passphrase by Argon2id) before they leave it.

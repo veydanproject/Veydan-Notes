@@ -137,6 +137,12 @@ mod tests {
                     "note_folder_list",
                     "open_url",
                     "sync_status",
+                    // The block of an update stands in every window (platform-spec 14.8).
+                    "update_required",
+                    "update_required_busy",
+                    "update_required_check",
+                    "update_required_open",
+                    "update_required_shown",
                     "window_minimize",
                 ]
             );
@@ -158,12 +164,14 @@ mod tests {
             "lock_recovery_regenerate",
             "vault_replaced_keys",
             "vault_replaced_keys_open",
+            "vault_replaced_keys_give_up",
             "demo_seed",
             "app_clear_data",
             "sync_set_config",
             "sync_create_vault",
             "sync_join_vault",
             "sync_leave",
+            "sync_device_forget",
             "sync_change_passphrase",
             "update_check",
             "update_open",
