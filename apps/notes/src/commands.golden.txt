@@ -118,6 +118,7 @@ sync_run_now shell all
 sync_set_config shell all
 sync_status shell all
 sync_trigger shell all
+sync_unsynced_counts shell all
 tray_set_labels shell desktop
 tray_settings_get shell desktop
 tray_settings_set shell desktop
