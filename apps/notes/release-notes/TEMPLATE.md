@@ -12,6 +12,10 @@ For the people who use Veydan Notes: what changed for them, never how.
 - Start a line with the part of the app it is about: Notes, Editor, Search, Sync, Backup, Interface.
 - Nothing of the app changed: one line under "## Improved",
   "- Maintenance update: the same app, built again."
+- The app is on iOS: beside X.Y.Z.md goes X.Y.Z.ru.md, the same lines in
+  Russian under "## Новое", "## Улучшено", "## Исправлено" (at most 200
+  characters a line), in the words of the app's Russian screens: the App
+  Store shows "What's New" in both languages.
 
 Examples:
 - Editor: tables can be sorted by any column.

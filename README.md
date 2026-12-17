@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="docs/images/logo.png" width="112" alt="Veydan Notes logo">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-dark.svg">
+    <img src="docs/images/logo-light.svg" width="380" alt="The logo of Veydan Notes: Thoughts. Ideas. Knowledge.">
+  </picture>
 </p>
 
 <h1 align="center">Veydan Notes</h1>
@@ -10,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/veydanproject/Veydan-Notes/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/veydanproject/Veydan-Notes?style=flat-square&color=10b981&label=release"></a>
+  <a href="https://github.com/veydanproject/Veydan-Notes/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/veydanproject/Veydan-Notes?style=flat-square&color=e0962a&label=release"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/Windows%20·%20macOS%20·%20Linux%20·%20Android-0b0d14?style=flat-square">
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-AGPL--3.0-0b0d14?style=flat-square"></a>
 </p>
@@ -21,6 +24,7 @@
 
 <p align="center">
   <a href="https://github.com/veydanproject/Veydan-Notes/releases/latest"><b>Download</b></a> ·
+  <a href="https://play.google.com/store/apps/details?id=net.veydan.notes">Google Play</a> ·
   <a href="#features">Features</a> ·
   <a href="#on-your-phone">On your phone</a> ·
   <a href="#privacy">Privacy</a> ·
@@ -29,7 +33,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/hero-dark.jpg">
-  <img alt="Veydan Notes: a note with a table and a checklist on the computer and on a phone" src="docs/images/hero-light.jpg">
+  <img alt="Veydan Notes: a note with a photo on the computer and a checklist on a phone" src="docs/images/hero-light.jpg">
 </picture>
 
 ## Why Veydan Notes
@@ -54,8 +58,8 @@ links and images — or switch to the raw Markdown source with one click.
 Paste or drop a picture or a file and it becomes an attachment.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/screen-note-image-dark.png">
-  <img alt="A note with an image, a quote and a code block" src="docs/images/screen-note-image-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/screen-checklist-dark.webp">
+  <img alt="A note with a checklist and colored tags" src="docs/images/screen-checklist-light.webp">
 </picture>
 
 ### Organise your way
@@ -70,8 +74,8 @@ Paste or drop a picture or a file and it becomes an attachment.
   `{{date}}`, `{{time}}` and `{{title}}` filled in.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/screen-trip-dark.png">
-  <img alt="A travel plan with a photo, in the Personal folder" src="docs/images/screen-trip-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/screen-trip-dark.webp">
+  <img alt="A hiking plan with a photo, in the Travel folder" src="docs/images/screen-trip-light.webp">
 </picture>
 
 ### A table of all your notes
@@ -80,8 +84,8 @@ Switch the list to a **table**: tags become columns (status, project, area…),
 so a pile of notes turns into a tracker you can sort.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/screen-table-dark.png">
-  <img alt="The table view: tags as columns" src="docs/images/screen-table-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/screen-table-dark.webp">
+  <img alt="The table view: tags as columns" src="docs/images/screen-table-light.webp">
 </picture>
 
 ### Find anything, keep everything
@@ -92,8 +96,14 @@ so a pile of notes turns into a tracker you can sort.
 - **Safe sync conflicts** — if two devices change the same lines, nothing is
   thrown away: you choose per piece what to keep.
 - **Crash-safe drafts** — unsaved text comes back after an unexpected close.
+- **Trash** — a deleted note waits there until you restore it or empty it.
 - **Edits from outside** — change a file in another editor and the app picks
   it up.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/screen-search-dark.webp">
+  <img alt="Full-text search: the found words are highlighted" src="docs/images/screen-search-light.webp">
+</picture>
 
 ### Capture in a second
 
@@ -111,11 +121,13 @@ optionally **encrypted with a passphrase**.
 ## On your phone
 
 The Android app has the same notes, folders, tags and editor, plus photo and
-file attachments straight from the phone.
+file attachments straight from the phone. Share a text, a photo or a file
+from any other app and it becomes a new note. On an unfolded phone or a small
+tablet the list and the open note stand side by side.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/phones-dark.png">
-  <img alt="Veydan Notes on Android: the list, a note, a note with a photo and the folders" src="docs/images/phones-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/phones-dark.webp">
+  <img alt="Veydan Notes on Android: the list, a note with a photo, a table and the folders" src="docs/images/phones-light.webp">
 </picture>
 
 ## Sync between your devices
@@ -128,12 +140,11 @@ from your other devices with the same passphrase:
 - **an S3-compatible bucket** (AWS S3, MinIO, Cloudflare R2…);
 - **a WebDAV share** (Nextcloud and others).
 
-Sync is in **beta**.
-
 ## Download
 
 Get the latest version from the
 **[releases page](https://github.com/veydanproject/Veydan-Notes/releases/latest)**.
+Under its icon the app is called **vNotes**.
 
 | Platform | What to download |
 |---|---|
@@ -141,14 +152,14 @@ Get the latest version from the
 | **macOS** — Apple Silicon | the `.dmg` marked `aarch64` |
 | **macOS** — Intel | the `.dmg` marked `x64` |
 | **Linux** (x64) | `.AppImage`, or `.deb` / `.rpm` for your distribution |
-| **Android** 8.0 and newer (64-bit ARM) | the `.apk` |
+| **Android** 8.0 and newer (64-bit ARM) | [Google Play](https://play.google.com/store/apps/details?id=net.veydan.notes), or the `.apk` |
+| **iPhone** | not on the App Store yet (the `.ipa` of a release is signed for the store: it does not install by itself). Until then the same notes are in [Veydan Space for iPhone](https://apps.apple.com/app/id6836577843) |
 
-If macOS refuses to open the app on the first launch, right-click it and
-choose **Open**.
+The macOS app is signed with our Developer ID and notarized by Apple.
 
 The app updates itself when a new version comes out. Installed from a
 `.deb` or `.rpm`? The app tells you about the new version, and you install it
-from the releases page.
+from the releases page. An app from a store is updated by the store.
 Every release comes with a short note of what is new, improved and fixed:
 read it on the releases page before you update.
 
@@ -166,7 +177,9 @@ read it on the releases page before you update.
   passphrase by Argon2id) before they leave it.
 - **On the device, notes are plain Markdown files** — that is what keeps them
   yours and readable anywhere. Protect the disk with full-disk encryption.
-- **App lock** — a PIN or password, with auto-lock; it locks the app window.
+- **App lock** — a PIN or password, with auto-lock, and after three wrong
+  tries a wait that grows each time; it locks the app window, it does not
+  encrypt files.
 
 ## The Veydan family
 

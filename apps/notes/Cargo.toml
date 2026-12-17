@@ -4,7 +4,7 @@
 
 [package]
 name = "veydannotes"
-version = "5.3.0"
+version = "5.3.1"
 description = "Notes, folders, tags, attachments, history, templates and quick capture"
 authors = ["Veydan Project"]
 edition = "2021"
